@@ -8,9 +8,7 @@ export default {
     container: {
       center: true,
       padding: "2rem",
-      screens: {
-        "2xl": "1400px",
-      },
+      screens: { "2xl": "1400px" },
     },
     extend: {
       colors: {
@@ -57,33 +55,89 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        // Romantic custom colors
+        rose: "hsl(var(--rose))",
+        "deep-rose": "hsl(var(--deep-rose))",
+        blush: "hsl(var(--blush))",
+        lavender: "hsl(var(--lavender))",
+        cream: "hsl(var(--cream))",
+        petal: "hsl(var(--petal))",
+        lilac: "hsl(var(--lilac))",
+        gold: "hsl(var(--gold))",
       },
       borderRadius: {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
       },
+      fontFamily: {
+        script: ["'Dancing Script'", "cursive"],
+        "great-vibes": ["'Great Vibes'", "cursive"],
+        body: ["'Nunito'", "sans-serif"],
+      },
       keyframes: {
         "accordion-down": {
-          from: {
-            height: "0",
-          },
-          to: {
-            height: "var(--radix-accordion-content-height)",
-          },
+          from: { height: "0" },
+          to: { height: "var(--radix-accordion-content-height)" },
         },
         "accordion-up": {
-          from: {
-            height: "var(--radix-accordion-content-height)",
-          },
-          to: {
-            height: "0",
-          },
+          from: { height: "var(--radix-accordion-content-height)" },
+          to: { height: "0" },
+        },
+        "float-heart": {
+          "0%": { transform: "translateY(100vh) rotate(0deg) scale(0.8)", opacity: "0" },
+          "10%": { opacity: "0.7" },
+          "90%": { opacity: "0.4" },
+          "100%": { transform: "translateY(-10vh) rotate(20deg) scale(1.1)", opacity: "0" },
+        },
+        "float-gentle": {
+          "0%, 100%": { transform: "translateY(0px) rotate(-2deg)" },
+          "50%": { transform: "translateY(-14px) rotate(2deg)" },
+        },
+        "fade-up": {
+          from: { opacity: "0", transform: "translateY(30px)" },
+          to: { opacity: "1", transform: "translateY(0)" },
+        },
+        "fade-in-scale": {
+          from: { opacity: "0", transform: "scale(0.9)" },
+          to: { opacity: "1", transform: "scale(1)" },
+        },
+        "heartbeat": {
+          "0%, 100%": { transform: "scale(1)" },
+          "14%": { transform: "scale(1.2)" },
+          "28%": { transform: "scale(1)" },
+          "42%": { transform: "scale(1.15)" },
+          "70%": { transform: "scale(1)" },
+        },
+        "shimmer-pulse": {
+          "0%, 100%": { opacity: "0.6", transform: "scale(1)" },
+          "50%": { opacity: "1", transform: "scale(1.05)" },
+        },
+        "glow-pulse": {
+          "0%, 100%": { boxShadow: "0 0 20px hsl(345 70% 65% / 0.3)" },
+          "50%": { boxShadow: "0 0 50px hsl(345 70% 65% / 0.6), 0 0 80px hsl(270 50% 75% / 0.3)" },
+        },
+        "spin-slow": {
+          from: { transform: "rotate(0deg)" },
+          to: { transform: "rotate(360deg)" },
+        },
+        "twinkle": {
+          "0%, 100%": { opacity: "0.2", transform: "scale(0.8)" },
+          "50%": { opacity: "1", transform: "scale(1.3)" },
         },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "float-heart": "float-heart var(--duration, 8s) var(--delay, 0s) ease-in infinite",
+        "float-gentle": "float-gentle 4s ease-in-out infinite",
+        "fade-up": "fade-up 0.7s ease-out forwards",
+        "fade-in-scale": "fade-in-scale 0.5s ease-out forwards",
+        "heartbeat": "heartbeat 1.8s ease-in-out infinite",
+        "shimmer-pulse": "shimmer-pulse 2.5s ease-in-out infinite",
+        "glow-pulse": "glow-pulse 2s ease-in-out infinite",
+        "spin-slow": "spin-slow 20s linear infinite",
+        "twinkle": "twinkle 2s ease-in-out infinite",
       },
     },
   },
