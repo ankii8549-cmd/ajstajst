@@ -2,14 +2,14 @@ import { useState } from "react";
 
 // ✏️ EDIT YOUR REASONS HERE — add or remove as many as you like!
 const REASONS = [
-  { front: "01", back: "Your laugh is the most beautiful sound I've ever heard 😄" },
-  { front: "02", back: "The way you care for everyone around you melts my heart 💞" },
-  { front: "03", back: "Your kindness makes the whole world a better place 🌍" },
-  { front: "04", back: "You make even the simplest days feel like adventures ✨" },
-  { front: "05", back: "The way your eyes light up when you're excited 👀" },
-  { front: "06", back: "You always know exactly what to say to make me smile 😊" },
-  { front: "07", back: "Your strength and resilience inspire me every single day 💪" },
-  { front: "08", back: "Because with you, I feel like the luckiest person alive 🍀" },
+  { front: "01", back: "Tere se pyaar karne ke liye laakho reasons kam padenge" },
+  { front: "02", back: "Tu itni care krti h, mere har problem me saath rehti hai mere" },
+  { front: "03", back: "Mere itne chutiyape ke baad v mera saath nhi chora kabhi" },
+  { front: "04", back: "Itna pdeshan karne ke baad bhi jhel rhi hai mujhe✨" },
+  { front: "05", back: "Or apke sundarta ke to kehne hi kya👀" },
+  { front: "06", back: "Haan thode daant thede h but lipsss ummmmmm 😊" },
+  { front: "07", back: "Aaap mere life ke best gift ho isse better ldki bhagwan de hi nahi sakte the mujhe💪" },
+  { front: "08", back: "Or return gift to doge hi aap mujhe ifykyk.....picssss🍀" },
 ];
 
 export default function ReasonsSection() {

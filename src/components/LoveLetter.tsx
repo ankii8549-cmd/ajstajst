@@ -3,13 +3,15 @@ import { useState } from "react";
 // ✏️ EDIT YOUR LOVE LETTER HERE
 const LETTER_CONTENT = `My Dearest Love,
 
-If I could hold every star in the sky and give them to you, it still wouldn't be enough to express how much you mean to me.
+Babyyy Sabse Pehle to bhot Bada wala Thankyou Mere life me aane ke liye. apko idea v nahi hai aap kitne important ho mere liye ab to main aapke bina apni life imagine v nahi kar sakta, 
 
-You came into my life and painted it in the most beautiful colours I never knew existed. Your laugh is my favourite sound. Your smile is the light that guides me home.
+i know main bhot padeshan karta hu apko bhot ladta hu aapse but is sabse jyada pyaar karta hu betuuuuuuu
 
-On your birthday, I want you to know that every single day with you is a celebration. You make ordinary moments feel like magic, and I am so incredibly grateful to call you mine.
+bas kuch saal ki or baat h hai fir to apko roz hi jhelna padega mujhe wo v in person waise ab tk to aadat ho jaani chaiye thi aapko meri bakchodiyon ki jo v main karta hu but koi nhi itne jldi to picha nhi chootega mere se jhelna to pdega you don't have any option babyyyyyyyyyy. 
 
-I love you more than words could ever hold — but I will spend every day of my life trying to show you.
+On your birthday, I want you to know that every single day with you is a celebration. 
+
+I love you more than words could ever hold but I will spend every day of my life trying to show you.
 
 With every heartbeat,
 Yours forever 💕`;

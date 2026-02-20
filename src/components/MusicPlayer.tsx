@@ -4,8 +4,8 @@ import { Music, Pause, Play, Volume2, VolumeX } from "lucide-react";
 // ✏️ REPLACE WITH YOUR OWN MUSIC URL (mp3 link)
 // You can upload music to a public URL or use a free romantic track.
 // Example: A beautiful piano piece from a CDN
-const MUSIC_URL =
-  "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3";
+
+  const MUSIC_URL = "/Musiccc.mp3";
 
 export default function MusicPlayer() {
   const audioRef = useRef<HTMLAudioElement>(null);

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 // ✏️ SET YOUR GIRLFRIEND'S BIRTHDAY HERE (format: YYYY-MM-DD)
-const BIRTHDAY_DATE = "2025-12-25";
+const BIRTHDAY_DATE = "2026-02-22";
 
 interface TimeLeft {
   days: number;
@@ -91,7 +91,7 @@ export default function CountdownSection() {
         )}
 
         <p className="mt-8 font-body text-sm text-[hsl(var(--muted-foreground))] italic">
-          ✏️ Edit the birthday date in CountdownSection.tsx
+          
         </p>
       </div>
     </section>

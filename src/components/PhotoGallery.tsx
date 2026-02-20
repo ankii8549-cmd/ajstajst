@@ -5,27 +5,27 @@ import { X, ChevronLeft, ChevronRight } from "lucide-react";
 // You can upload photos in the chat and use them here!
 const PLACEHOLDER_PHOTOS = [
   {
-    src: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=600&q=80",
+    src: "/1.jpeg",
     caption: "Our first memory 🌸",
   },
   {
-    src: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=600&q=80",
+    src: "/2.jpeg",
     caption: "Just us ❤️",
   },
   {
-    src: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600&q=80",
+    src: "/3.jpeg",
     caption: "Smiling together 😊",
   },
   {
-    src: "https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=600&q=80",
+    src: "/4.jpeg",
     caption: "Golden hour magic ✨",
   },
   {
-    src: "https://images.unsplash.com/photo-1494774157365-9e04c6720e47?w=600&q=80",
+    src: "/5.jpeg",
     caption: "Forever yours 💕",
   },
   {
-    src: "https://images.unsplash.com/photo-1484186304000-84eb48e8b29a?w=600&q=80",
+    src: "/6.jpeg",
     caption: "My favourite person 🌷",
   },
 ];
@@ -74,7 +74,7 @@ export default function PhotoGallery() {
           ))}
         </div>
         <p className="text-center mt-6 text-sm font-body text-[hsl(var(--muted-foreground))] italic">
-          ✏️ Replace the photos above with your own memories!
+          
         </p>
       </div>
 

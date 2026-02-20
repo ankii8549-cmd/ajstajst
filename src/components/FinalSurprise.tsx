@@ -3,7 +3,7 @@ import { useState } from "react";
 // ✏️ EDIT YOUR FINAL MESSAGE HERE
 const FINAL_MESSAGE = "Will you always be mine? 💍";
 const FINAL_SUBTEXT =
-  "Every day I fall in love with you all over again. You are my greatest adventure, my safest place, and my most beautiful reason to smile. I love you — yesterday, today, forever. Happy Birthday, my love. 🌸";
+  "Every day I fall in love with you all over again. You are my greatest adventure, my safest place, and my most beautiful reason to smile. I love you yesterday, today, forever. Happy Birthday, my love.once again Happy birthdayy betuuu I love you babe 🌸";
 
 interface Confetti {
   id: number;

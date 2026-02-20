@@ -12,31 +12,31 @@ const MILESTONES: Milestone[] = [
   {
     date: "The Beginning",
     title: "How We Met",
-    description: "It was one of those ordinary days that somehow turned into the most extraordinary moment of my life. I saw you and everything changed.",
+    description: "The very first day I came to coaching in 9th grade, that was the day I fell in love with you at first sight.",
     emoji: "🌟",
   },
   {
     date: "Our First Talk",
     title: "Hello, Beautiful",
-    description: "I remember being nervous, heart racing, hands trembling a little. But you smiled and suddenly everything felt right in the world.",
+    description: "On Teacher’s Day, we spoke for the first time in school. And that same evening at coaching, we were planning to switch off the lights and surprise sir.",
     emoji: "💬",
   },
   {
     date: "First Date",
-    title: "The Day That Changed Everything",
-    description: "We laughed, we talked for hours without noticing the time passing. I knew that evening that you were someone truly special.",
+    title: "Sujeet Fast Food",
+    description: "We never really had an official first date, but I consider the day we went to eat momos as our first date… even though you got angry and left.",
     emoji: "🌹",
   },
   {
     date: "A Special Moment",
     title: "When I Knew",
-    description: "There was this one quiet moment — just us — when I realized I never wanted to imagine a life without you in it.",
+    description: "There wasn’t any specific special moment, but from the very first day, I realized you were the one I wanted.",
     emoji: "💫",
   },
   {
     date: "Today & Always",
     title: "Our Beautiful Journey",
-    description: "Every day with you is a gift. Every smile, every hug, every little memory — they're all treasures I hold close to my heart.",
+    description: "Every day with you is a gift. Every smile, every hug, every little memory they're all treasures I hold close to my heart.",
     emoji: "❤️",
   },
 ];
